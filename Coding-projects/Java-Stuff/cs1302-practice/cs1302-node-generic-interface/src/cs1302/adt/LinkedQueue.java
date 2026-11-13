@@ -16,10 +16,10 @@ public class LinkedQueue<T> extends AbstractLinkedContainer<T> {
     @Override
     public void add(T item) {
         if (isEmpty()) {
-            this.head = new Node<T>(item);
+            this.head = new Node<>(item);
             this.tail = this.head;
         } else {
-            this.tail.setNext(new Node<T>(item));
+            this.tail.setNext(new Node<>(item));
             this.tail = this.tail.getNext();
         } // if
         this.size++;
